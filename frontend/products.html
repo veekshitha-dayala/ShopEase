@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Products</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Shop<span>Ease</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="#categories">Categories</a></li>
+            </ul>
+
+            <div class="user-actions" id="userActions">
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+            </div>
+
+            <div class="nav-actions">
+                <input type="text" id="searchInput" placeholder="Search products...">
+                <a href="cart.html" class="cart-btn">🛒 Cart</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Heading -->
+    <section class="page-heading">
+        <h1>Our Products</h1>
+        <p>Explore our collection and find your favourites.</p>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-page">
+
+        <div class="filter-section" id="categories">
+            <h3>Categories</h3>
+
+            <button type="button" class="filter-btn" data-category="All">All Products</button>
+            <button type="button" class="filter-btn" data-category="Fashion">Fashion</button>
+            <button type="button" class="filter-btn" data-category="Electronics">Electronics</button>
+            <button type="button" class="filter-btn" data-category="Footwear">Footwear</button>
+            <button type="button" class="filter-btn" data-category="Accessories">Accessories</button>
+        </div>
+
+        <div class="products-content">
+            <h2>All Products</h2>
+
+            <!-- Sorting -->
+            <div class="sort-section">
+                <label for="sortSelect">Sort by Price:</label>
+
+                <select id="sortSelect">
+                    <option value="default">Default</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="high-low">Price: High to Low</option>
+                </select>
+            </div>
+
+            <div class="product-container" id="productContainer">
+                <!-- Products displayed using JavaScript -->
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <h2>ShopEase</h2>
+        <p>Your favourite shopping destination.</p>
+        <p>© 2026 ShopEase. All rights reserved.</p>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

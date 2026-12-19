@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .admin-section {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .admin-form {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            max-width: 700px;
+            margin: 20px 0;
+        }
+
+        .admin-form input {
+            padding: 12px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .admin-form button {
+            padding: 12px;
+            cursor: pointer;
+        }
+
+        .admin-product {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .admin-product img {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+        }
+
+        .admin-product-info {
+            flex: 1;
+        }
+
+        .admin-product button {
+            padding: 9px 15px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        .delete-product-btn {
+            background: #d9534f;
+            color: white;
+            border: none;
+        }
+
+        .cancel-edit-btn {
+            background: #777;
+            color: white;
+            border: none;
+        }
+
+        @media (max-width: 600px) {
+            .admin-form {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>ShopEase Admin</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <button id="adminLogout">Logout</button>
+        </nav>
+    </header>
+
+    <section class="admin-section">
+        <h1>Admin Dashboard</h1>
+        <p>Manage products and customer orders.</p>
+    </section>
+
+    <!-- PRODUCT MANAGEMENT -->
+    <section class="admin-section">
+        <h2>Product Management</h2>
+
+        <h3 id="productFormTitle">Add New Product</h3>
+
+        <form id="productForm" class="admin-form">
+
+            <input
+                type="text"
+                id="productName"
+                placeholder="Product Name"
+                required
+            >
+
+            <input
+                type="text"
+                id="productCategory"
+                placeholder="Category"
+                required
+            >
+
+            <input
+                type="number"
+                id="productPrice"
+                placeholder="Price"
+                min="1"
+                required
+            >
+
+            <input
+                type="number"
+                id="productRating"
+                placeholder="Rating (1 to 5)"
+                min="1"
+                max="5"
+                step="0.1"
+                required
+            >
+
+            <input
+                type="url"
+                id="productImage"
+                placeholder="Product Image URL"
+                required
+            >
+
+            <button type="submit" id="productSubmitBtn">
+                Add Product
+            </button>
+
+            <button
+                type="button"
+                id="cancelEditBtn"
+                class="cancel-edit-btn"
+                hidden
+            >
+                Cancel Edit
+            </button>
+
+        </form>
+
+        <h3>All Products</h3>
+
+        <div id="adminProductsContainer">
+            <p>Loading products...</p>
+        </div>
+    </section>
+
+    <!-- ORDER MANAGEMENT -->
+    <section class="admin-section">
+        <h2>All Customer Orders</h2>
+
+        <div id="adminOrdersContainer">
+            <p>Loading orders...</p>
+        </div>
+    </section>
+
+    <script src="js/admin.js"></script>
+
+</body>
+</html>

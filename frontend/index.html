@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Online Shopping</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Shop<span>Ease</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#footer">Contact</a></li>
+            </ul>
+                <div class="user-actions" id="userActions">
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+</div>
+
+            <div class="nav-actions">
+                <input type="text" id="searchInput" placeholder="Search products...">
+                <a href="cart.html" class="cart-btn">
+    🛒 Cart (<span id="cartCount">0</span>)
+</a>
+<a href="order-history.html" class="cart-btn">My Orders</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Style</h1>
+            <p>Find everything you love, all in one place.</p>
+            <a href="#products" class="shop-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <h2>Shop By Category</h2>
+        <p>Explore our popular categories</p>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400" alt="Shoes">
+                <h3>Footwear</h3>
+            </div>
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400" alt="Fashion">
+                <h3>Fashion</h3>
+            </div>
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Headphones">
+                <h3>Electronics</h3>
+            </div>
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400" alt="Watch">
+                <h3>Accessories</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="products" id="products">
+        <h2>Featured Products</h2>
+        <p>Our handpicked products for you</p>
+
+        <div class="product-container" id="productContainer">
+            <!-- Products will be displayed using JavaScript -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <h2>ShopEase</h2>
+        <p>Your favourite shopping destination.</p>
+        <p>© 2026 ShopEase. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
+

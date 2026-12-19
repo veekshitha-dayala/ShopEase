@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Product Details</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Shop<span>Ease</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="index.html#categories">Categories</a></li>
+            </ul>
+
+            <div class="user-actions" id="userActions">
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-btn">🛒 Cart</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> /
+        <a href="products.html">Products</a> /
+        <span>Product Details</span>
+    </div>
+
+    <!-- Product Details -->
+    <section class="product-details">
+
+        <div class="details-image">
+            <img id="productImage" src="" alt="Product Image">
+        </div>
+
+        <div class="details-info">
+
+            <h1 id="productName">Loading product...</h1>
+
+            <p class="rating" id="productRating"></p>
+
+            <h2 class="details-price" id="productPrice"></h2>
+
+            <p class="description">
+                Experience comfort and style with our quality products.
+                Designed for everyday use with excellent durability.
+            </p>
+
+            <p>
+                <strong>Availability:</strong>
+                <span class="available">In Stock</span>
+            </p>
+
+            <div class="size-section" id="sizeSection">
+                <h3>Select Size</h3>
+                <button class="size-btn" data-size="6">6</button>
+                <button class="size-btn" data-size="7">7</button>
+                <button class="size-btn" data-size="8">8</button>
+                <button class="size-btn" data-size="9">9</button>
+                <button class="size-btn" data-size="10">10</button>
+            </div>
+
+            <div class="quantity-section">
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" value="1" min="1">
+            </div>
+
+            <div class="details-buttons">
+                <button class="add-btn" id="addToCartBtn">Add to Cart</button>
+                <button class="buy-btn" id="buyNowBtn">Buy Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Product Description -->
+    <section class="extra-details">
+        <h2>Product Description</h2>
+        <p>
+            Explore quality products at ShopEase.
+            Enjoy comfort, style and great value with your purchase.
+        </p>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="extra-details" id="reviewsSection">
+
+        <h2>Customer Reviews & Ratings</h2>
+
+        <div class="review-summary">
+            <h3 id="averageRating">⭐ No ratings yet</h3>
+            <p id="totalReviews">No customer reviews yet.</p>
+        </div>
+
+        <!-- Review Form -->
+        <div class="review-form">
+            <h3>Write Your Review</h3>
+
+            <label for="reviewRating">Select Rating:</label>
+
+            <select id="reviewRating">
+                <option value="5">⭐⭐⭐⭐⭐ - Excellent</option>
+                <option value="4">⭐⭐⭐⭐ - Very Good</option>
+                <option value="3">⭐⭐⭐ - Good</option>
+                <option value="2">⭐⭐ - Fair</option>
+                <option value="1">⭐ - Poor</option>
+            </select>
+
+            <label for="reviewComment">Your Review:</label>
+
+            <textarea
+                id="reviewComment"
+                rows="4"
+                maxlength="500"
+                placeholder="Share your experience with this product..."
+            ></textarea>
+
+            <button id="submitReviewBtn" class="add-btn">
+                Submit Review
+            </button>
+
+            <p id="reviewMessage"></p>
+        </div>
+
+        <!-- Display Reviews -->
+        <div class="reviews-list">
+            <h3>What Our Customers Say</h3>
+            <div id="reviewsContainer">
+                <p>Loading reviews...</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>ShopEase</h2>
+        <p>Your favourite shopping destination.</p>
+        <p>© 2026 ShopEase. All rights reserved.</p>
+    </footer>
+
+    <script src="js/product-details.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+</html>
